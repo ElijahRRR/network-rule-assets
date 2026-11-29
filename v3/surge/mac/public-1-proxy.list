@@ -1,4 +1,4 @@
-# managed rules; release 08132b6cabfeeff01a40
+# managed rules; release c68711a256ef46bfc3b7
 DOMAIN-KEYWORD,openai
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,challenges.cloudflare.com

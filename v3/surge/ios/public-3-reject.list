@@ -1,4 +1,4 @@
-# managed rules; release 08132b6cabfeeff01a40
+# managed rules; release c68711a256ef46bfc3b7
 DOMAIN-KEYWORD,admarvel
 DOMAIN-KEYWORD,admaster
 DOMAIN-KEYWORD,adsage
@@ -327,7 +327,6 @@ DOMAIN-SUFFIX,stg8.com
 DOMAIN-SUFFIX,switchadhub.com
 DOMAIN-SUFFIX,sycbbs.com
 DOMAIN-SUFFIX,synacast.com
-DOMAIN-SUFFIX,sysdig.com
 DOMAIN-SUFFIX,talkingdata.com
 DOMAIN-SUFFIX,talkingdata.net
 DOMAIN-SUFFIX,tansuotv.com
