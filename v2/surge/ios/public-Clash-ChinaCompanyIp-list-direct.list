@@ -1,4 +1,4 @@
-# managed rules; release a7837a37da524fa2f279
+# managed rules; release 99ce8878a0b88a5b28bf
 IP-CIDR,8.128.0.0/10
 IP-CIDR,8.209.32.0/22
 IP-CIDR,8.209.40.0/21
