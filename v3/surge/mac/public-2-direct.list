@@ -1,4 +1,4 @@
-# managed rules; release 46966c70ae692540f69b
+# managed rules; release 4d06b1036801e3765d7a
 DOMAIN-SUFFIX,acl4.ssr
 DOMAIN-SUFFIX,ip6-localhost
 DOMAIN-SUFFIX,ip6-loopback
