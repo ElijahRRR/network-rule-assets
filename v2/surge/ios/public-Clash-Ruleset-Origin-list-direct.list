@@ -1,4 +1,4 @@
-# managed rules; release 86106e7f52bdc8541902
+# managed rules; release d98d944d5bde89c87aa4
 DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,origin-a.akamaihd.net

@@ -1,4 +1,4 @@
-# managed rules; release 86106e7f52bdc8541902
+# managed rules; release d98d944d5bde89c87aa4
 DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,dualstack.apiproxy-
 DOMAIN-KEYWORD,netflixdnstest
